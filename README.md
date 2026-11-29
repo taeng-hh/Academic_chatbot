@@ -7,24 +7,9 @@
 - 학번: 202432871
 - 이름: 함태은
 - 배포 URL: https://myacademicchatbot1.streamlit.app/
-- 안내문에 적힌 11월 11일 23:59 서비스 유지 조건 확인
+- ** 현재는 streamlit에 배포한 사이트를 삭제한 상태
 
-## Windows VS Code · Git Bash 실행
-
-```bash
-cd "프로젝트를_압축해제한_폴더/ExamAgent_Streamlit"
-py -3.12 -m venv .venv
-source .venv/Scripts/activate
-python -m pip install --upgrade pip
-python -m pip install -r requirements.txt
-# 테스트까지 하려면: python -m pip install -r requirements-dev.txt
-cp .env.example .env
-# .env를 열어 OPENAI_API_KEY를 실제 키로 수정하세요.
-python -m streamlit run app.py
-```
-
-`py -3.12`를 찾을 수 없으면 Python 3.12를 설치하거나 `python -m venv .venv`를 사용하세요.
-
+  
 ## Streamlit Community Cloud 배포
 
 1. 프로젝트를 **비밀값 없이** GitHub 저장소에 push합니다.
@@ -89,4 +74,4 @@ python -m pytest tests/test_live_api.py --run-live-api -q
 
 추출된 문제 내용과 답안만 근거로 답합니다. 출석·과거 시험·제공되지 않은 듣기 대본은 확인할 수 없으며, 스캔 PDF는 먼저 OCR 변환이 필요합니다. 원문 추출 누락을 표시합니다. 한 대화 턴의 API 시간 예산은 약 18초, 의도 해석은 최대 5초이며 재시도는 하지 않습니다. 실제 네트워크·브라우저·클라우드 E2E 20초 달성은 별도로 실측해야 합니다. 화면에는 응답 처리 시간을 표시하지만 브라우저 페인트 완료까지의 측정값은 아닙니다.
 
-구조화 출력 연결은 [OpenAI 공식 문서](https://developers.openai.com/api/docs/guides/structured-outputs?api-mode=responses)를 참고했습니다. 최근 구현 범위와 실행 여부는 [변경 기록](docs/IMPROVEMENT_REVIEW.md)에 기록합니다.
+
